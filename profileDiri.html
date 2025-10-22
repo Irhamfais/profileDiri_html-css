@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Irham</title>
+    <link rel="icon" type="image/x-icon" href="./crown.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Profil Mahasiswa</h1>
+        <nav>
+          <a href="#pendidikan">Riwayat Pendidikan</a>
+          <a href="#organisasi">Pengalaman Organisasi</a>
+          <a href="#hobi">Hobi</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </header>
+
+      <aside class="sidebar">
+        <h3>Biodata</h3>
+        <div class="biodata">
+          <img src="./irham.png" alt="Foto Irham" />
+          <p><b>Nama:</b> Irham Fais</p>
+          <p><b>Alamat:</b> Badung, Bali</p>
+          <p><b>Email:</b> irhamfais791@mail.com</p>
+          <p><b>Media Sosial:</b></p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/irhmss_/" target="_blank"
+              >📷 Instagram</a
+            >
+            <a href="https://www.linkedin.com/in/irhamfaiss/" target="_blank"
+              >💼 LinkedIn</a
+            >
+            <a href="https://www.youtube.com/@irhmss_" target="_blank"
+              >🎥 YouTube</a
+            >
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section id="pendidikan">
+          <h2>Riwayat Pendidikan</h2>
+          <ul class="education-list">
+            <li>🎓 SD Negeri 5 Karang Bayat</li>
+            <li>🎓 SMP Negeri 3 Tanggul</li>
+            <li>🎓 SMA Negeri 2 Tanggul</li>
+            <li>🎓 Universitas Udayana</li>
+          </ul>
+        </section>
+
+        <section id="organisasi">
+          <h2>Pengalaman Organisasi</h2>
+          <table>
+            <tr>
+              <th>Nama Organisasi</th>
+              <th>Jabatan</th>
+              <th>Periode</th>
+              <th>Kegiatan</th>
+            </tr>
+            <tr>
+              <td>OSIS SMP Negeri 3 Tanggul</td>
+              <td>Kadiv Kewirausahan</td>
+              <td>2019-2020</td>
+              <td>
+                Mengelola Program Kerja di Bidang Kewirausahan seperti Bazar
+              </td>
+            </tr>
+            <tr>
+              <td>Majelis Permusyawarahan Kelas SMA Negeri 2 Tanggul</td>
+              <td>Koordinator Kelas</td>
+              <td>2022-2024</td>
+              <td>Mengorganisir Kelas dalam Mengikuti Kegiatan di Sekolah</td>
+            </tr>
+            <tr>
+              <td>Himpunan Mahasiswa Teknologi Informasi</td>
+              <td>Anggota Bidang Sarpras Divisi Workshop</td>
+              <td>2025</td>
+              <td>
+                Mengelola Inventaris Barang Himpunan dan Mengelola Tempat dan
+                Barang Untuk Kegiatan
+              </td>
+            </tr>
+          </table>
+        </section>
+
+        <section id="hobi">
+          <h2>Hobi</h2>
+          <ol class="hobby-list">
+            <li>🎵 Mendengarkan Musik</li>
+            <li>🎬 Menonton Film</li>
+          </ol>
+        </section>
+
+        <section id="kontak">
+          <h2>Hubungi Saya</h2>
+          <p style="text-align: center; margin-bottom: 1.5rem;">
+            Silakan isi formulir di bawah ini untuk menghubungi saya:
+          </p>
+
+          <form
+            action="mailto:irhamfais791@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="form-group">
+              <label for="nama">Nama:</label>
+              <input type="text" id="nama" name="nama" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="pesan">Pesan:</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-buttons">
+              <input type="submit" value="Kirim Pesan" />
+              <input type="reset" value="Reset" />
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; 2025 Profil Irham. All Rights Reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
